@@ -100,14 +100,16 @@ Role   →  Tech Lead · Full-Stack (Backend + Frontend) · DevOps · Sep 2026 �
 Skills →  System Design · Software Architecture · Database Design
 ```
 
-- 👑 **Led the project end to end** — wrote the SRS (**195 functional requirements**), designed a modular-monolith architecture and a **160+ table** data model, and coordinated backend, web and mobile work
-- 🏬 Multi-branch back office in **Filament 5** (**85+ resources**): orders & POS, **IMEI-level inventory** and stock transfers, tills, staff attendance & payroll, expenses, and branch-based access control
-- 🔁 **Trade-in** (buying used phones) and **repair-ticket** flows with full status history, plus online-order fulfilment from the branches
+- 👑 **Led the project end to end** — wrote the SRS (**200+ functional requirements** across 16 modules), designed a modular-monolith architecture and a **160+ table** data model, and coordinated backend, web and mobile work
+- 🏬 Multi-branch back office in **Filament 5** (**90+ resources**): orders & POS, **IMEI-level inventory** and stock transfers, tills, staff attendance & payroll, expenses, and branch-based access control
+- 🔁 **Trade-in** (buying used phones) and **repair** flows with per-model repair pricing and full status history, plus online-order fulfilment from the branches
 - 🇦🇹 Built for Austrian / EU rules — gross EUR pricing with 20% VAT, **margin-scheme VAT** for used phones, GDPR, withdrawal rights, and compliant PDF invoices
-- 🔌 One versioned REST API with `/web` and `/mobile` surfaces (**141 mobile endpoints**) on a shared Actions-based core — guest checkout with cart merge, Google / Apple sign-in, loyalty points and coupons
+- 🔌 One versioned REST API with `/web` and `/mobile` surfaces (**140+ mobile endpoints**) on a shared Actions-based core — guest checkout with cart merge, **Stripe and EPS** payments, Google / Apple sign-in, loyalty points and coupons
 - 🛍️ **Next.js 16** storefront (SSR, NextAuth v5, next-intl, TanStack Query) — German-first with English, plus a DE / EN / AR admin panel
+- 📲 Led the **Flutter** mobile app delivery — wrote the app requirements and the API developer guide
 - 🚀 **Owns the DevOps** for the platform — Docker-based deployment, **GitHub Actions CI/CD**, and **Nginx** for the API, admin panel and storefront
-- ✅ Backed by **240+ Pest test files** and auto-generated API documentation
+- ✅ Backed by **270+ Pest test files** and auto-generated API documentation
+- 🔗 **Live:** [mrmobile.at](https://mrmobile.at)
 
 <br/>
 </details>
