@@ -49,6 +49,7 @@
 | **Auth & Sec** | ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Sanctum](https://img.shields.io/badge/Sanctum-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![RBAC](https://img.shields.io/badge/RBAC-00D9FF?style=flat-square&logoColor=000) ![OTP](https://img.shields.io/badge/OTP_Auth-6C47FF?style=flat-square&logo=authy&logoColor=white) |
 | **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-00D9FF?style=flat-square&logoColor=000) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white) |
 | **Tooling** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white) ![FCM](https://img.shields.io/badge/FCM-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Spatie](https://img.shields.io/badge/Spatie-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
+| **Architecture** | ![System Design](https://img.shields.io/badge/System_Design-00D9FF?style=flat-square&logoColor=000) ![Software Architecture](https://img.shields.io/badge/Software_Architecture-00D9FF?style=flat-square&logoColor=000) ![Database Design](https://img.shields.io/badge/Database_Design-00D9FF?style=flat-square&logoColor=000) |
 
 </div>
 
@@ -96,6 +97,7 @@ Role  → Full-Stack Developer · FriendyCar · Apr 2026 – Present
 Stack  →  Laravel 13 · PHP 8.4 · Filament 5 · Next.js 16 · React 19 · MySQL · Sanctum · Stripe
 Scope  →  16 Modules · 160+ Tables · Web Shop + Mobile API · Multi-Branch · DE/EN
 Role   →  Tech Lead · Full-Stack (Backend + Frontend) · DevOps · Sep 2026 – Present
+Skills →  System Design · Software Architecture · Database Design
 ```
 
 - 👑 **Led the project end to end** — wrote the SRS (**195 functional requirements**), designed a modular-monolith architecture and a **160+ table** data model, and coordinated backend, web and mobile work
@@ -203,6 +205,7 @@ Role   →  Full-Stack / Odoo Developer · 2026
 Stack  →  Laravel · MySQL · Sanctum · Spatie Permissions
 Scope  →  Multi-Hospital · EN/AR · Multi-Role RBAC
 Role   →  Backend Developer · Freelance · Feb 2026 – Apr 2026
+Skills →  System Design · Software Architecture · Database Design
 ```
 
 
@@ -304,6 +307,7 @@ Stack  →  Laravel · Next.js · MySQL · JWT
 Scope  →  Vision 2030 aligned · EN/AR · 3 Dashboards
 Link   →  https://qaws.ai/en
 Role   →  Senior Full Stack Developer · Wikmedia Agency
+Skills →  System Design · Software Architecture · Database Design
 ```
 
 - 👤 End-to-end hiring platform: candidate profiles, job applications, and recruitment workflows
@@ -329,6 +333,7 @@ Stack  →  Laravel · Next.js · Flutter · MySQL
 Scope  →  Team Lead · EN/IT · Web + Mobile
 Link   →  https://rmedilizia.com
 Role   →  Team Lead · Senior Full Stack Developer · Wikmedia Agency
+Skills →  System Design · Software Architecture · Database Design
 ```
 
 - 👑 **Led full technical delivery** — API design, sprint planning, cross-platform integration (web + Flutter mobile)
@@ -353,6 +358,7 @@ Role   →  Team Lead · Senior Full Stack Developer · Wikmedia Agency
 Stack  →  Laravel · Next.js · Flutter · MySQL
 Scope  →  Multi-Tenant · Enterprise SaaS · AR/EN · Saudi Arabia 🇸🇦
 Role   →  Senior Full Stack Developer · Wikmedia Agency
+Skills →  System Design · Software Architecture · Database Design
 ```
 
 - 🏢 Multi-tenant invoicing & payments with **secure tenant isolation** and scalable B2B infrastructure
