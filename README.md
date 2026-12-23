@@ -96,7 +96,7 @@ Role  → Full-Stack Developer · FriendyCar · Apr 2026 – Present
 ```
 Stack  →  Laravel 13 · PHP 8.4 · Filament 5 · Next.js 16 · React 19 · MySQL · Sanctum · Stripe
 Scope  →  16 Modules · 160+ Tables · Web Shop + Mobile API · Multi-Branch · DE/EN
-Role   →  Tech Lead · Full-Stack (Backend + Frontend) · DevOps · Sep 2026 – Present
+Role   →  Tech Lead · Full-Stack (Backend + Frontend) · DevOps · Sep 2026 – Dec 2026
 Skills →  System Design · Software Architecture · Database Design
 ```
 
@@ -107,7 +107,7 @@ Skills →  System Design · Software Architecture · Database Design
 - 🔌 One versioned REST API with `/web` and `/mobile` surfaces (**140+ mobile endpoints**) on a shared Actions-based core — guest checkout with cart merge, **Stripe and EPS** payments, Google / Apple sign-in, loyalty points and coupons
 - 🛍️ **Next.js 16** storefront (SSR, NextAuth v5, next-intl, TanStack Query) — German-first with English, plus a DE / EN / AR admin panel
 - 📲 Led the **Flutter** mobile app delivery — wrote the app requirements and the API developer guide
-- 🚀 **Owns the DevOps** for the platform — Docker-based deployment, **GitHub Actions CI/CD**, and **Nginx** for the API, admin panel and storefront
+- 🚀 **Owned the DevOps** for the platform — Docker-based deployment, **GitHub Actions CI/CD**, and **Nginx** for the API, admin panel and storefront
 - ✅ Backed by **270+ Pest test files** and auto-generated API documentation
 - 🔗 **Live:** [mrmobile.at](https://mrmobile.at)
 
@@ -128,7 +128,7 @@ Skills →  System Design · Software Architecture · Database Design
 Stack  →  Odoo 19 · Python · PostgreSQL · Next.js 16 · React 19 · TypeScript · Docker
 Scope  →  Headless Odoo API · Web Storefront + Mobile App · AR/EN (RTL) · 5,600+ Products
 Link   →  https://herbandoil.sa
-Role   →  Full-Stack Developer (Odoo Backend + Next.js Frontend) · DevOps · Jan 2025 – Present
+Role   →  Full-Stack Developer (Odoo Backend + Next.js Frontend) · DevOps · Jan 2025 – Nov 2026
 ```
 
 - 🔌 Headless **REST API on Odoo** powering the storefront and mobile app — catalog with **faceted filters**, cart, orders, coupons and affiliate attribution
